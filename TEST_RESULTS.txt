@@ -1,0 +1,2 @@
+PASS: calculation, alert boundaries, invalid input, decimal comma
+PASS: health, two JSON resources, load/mean, login, 401, 403, admin, invalid token, retry 503->200, 503/404, invalid JSON schema
